@@ -1,0 +1,1 @@
+package com.smartkart.entity;  public enum Role {     USER,     ADMIN } 
