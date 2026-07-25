@@ -1,32 +1,34 @@
-# NovaCart Backend
+# SmartKart 🛒
 
-Spring Boot 3 REST API for the NovaCart e-commerce platform.
+A full-stack e-commerce web application built with Spring Boot and React.
 
-## Run
+## Tech Stack
 
-```bash
-# MySQL (default) — update application.properties credentials
+**Backend:** Spring Boot 3.2 · Spring Security · JWT · JPA · H2 (dev) · MySQL (prod)  
+**Frontend:** React 18 · Vite · Axios · React Router · React Hot Toast
+
+## Features
+
+- JWT authentication with refresh tokens
+- Role-based access (User / Admin)
+- Product search, filter by category, pagination
+- Cart management with quantity controls
+- Order placement and history
+- Global exception handling with standard API responses
+- Swagger UI at `/swagger-ui.html`
+
+## Running Locally
+
+### Backend
+cd backend
 mvn spring-boot:run
 
-# H2 dev profile (no MySQL)
-mvn spring-boot:run -Dspring-boot.run.profiles=dev
-```
+Runs on http://localhost:8081
+Swagger UI: http://localhost:8081/swagger-ui.html
 
-## Swagger
+### Frontend
+cd frontend
+npm install
+npm run dev
 
-http://localhost:8081/swagger-ui.html
-
-## Package Structure
-
-```
-com.novacart
-├── controller/    REST endpoints
-├── service/         Business logic
-├── repository/      JPA data access
-├── entity/          Database models
-├── dto/             Request/Response objects
-├── security/        JWT authentication
-├── exception/       Global error handling
-├── mapper/          DTO conversions
-└── config/          OpenAPI, data seeding
-```
+Runs on http://localhost:5173
