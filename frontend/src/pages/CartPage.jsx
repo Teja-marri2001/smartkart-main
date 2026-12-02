@@ -5,6 +5,7 @@ import { getCart, getSavedForLater, incrementCart, decrementCart, removeFromCart
 import { formatPrice } from "../lib/utils";
 import Button from "../components/ui/Button";
 import Card, { CardContent, CardHeader, CardTitle } from "../components/ui/Card";
+import SafeImage from "../components/ui/SafeImage";
 
 export default function CartPage() {
   const [items, setItems] = useState([]);
@@ -36,7 +37,9 @@ export default function CartPage() {
           ) : items.map((item) => (
             <Card key={item.id}>
               <CardContent className="flex gap-4 py-4">
-                <img src={item.imageUrl} alt={item.productName} className="h-24 w-24 rounded-xl object-cover" />
+                <Link to={`/products/${item.productId}`} className="shrink-0">
+                  <SafeImage src={item.imageUrl} alt={item.productName} className="h-24 w-24 rounded-xl object-cover" />
+                </Link>
                 <div className="flex-1">
                   <h3 className="font-semibold">{item.productName}</h3>
                   <p className="text-brand-600">{formatPrice(item.discountedPrice)}</p>
@@ -44,7 +47,7 @@ export default function CartPage() {
                     <button onClick={() => decrementCart(item.id).then(load)} className="rounded-lg border p-1.5"><FiMinus size={14} /></button>
                     <span>{item.quantity}</span>
                     <button onClick={() => incrementCart(item.id).then(load)} className="rounded-lg border p-1.5"><FiPlus size={14} /></button>
-                    <button onClick={() => saveForLater(item.id).then(load)} className="ml-auto text-sm text-slate-500 hover:text-brand-600"><FiBookmark /> Save</button>
+                    <button onClick={() => saveForLater(item.id).then(load)} className="ml-auto flex items-center gap-1 text-sm text-slate-500 hover:text-brand-600"><FiBookmark /> Save</button>
                     <button onClick={() => removeFromCart(item.id).then(load)} className="text-red-500"><FiTrash2 /></button>
                   </div>
                 </div>
@@ -57,8 +60,9 @@ export default function CartPage() {
             <>
               <h2 className="mt-8 text-xl font-bold">Saved for Later</h2>
               {saved.map((item) => (
-                <Card key={item.id}><CardContent className="flex items-center justify-between py-4">
-                  <span>{item.productName}</span>
+                <Card key={item.id}><CardContent className="flex items-center gap-4 py-4">
+                  <SafeImage src={item.imageUrl} alt={item.productName} className="h-16 w-16 shrink-0 rounded-lg object-cover" />
+                  <span className="flex-1">{item.productName}</span>
                   <Button variant="outline" size="sm" onClick={() => moveToCart(item.id).then(load)}>Move to Cart</Button>
                 </CardContent></Card>
               ))}

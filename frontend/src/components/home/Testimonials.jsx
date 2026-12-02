@@ -2,9 +2,9 @@ import { motion } from "framer-motion";
 import { FiStar } from "react-icons/fi";
 
 const testimonials = [
-  { name: "Priya Sharma", role: "Software Engineer", text: "NovaCart's checkout flow is incredibly smooth. The UI feels like a premium SaaS product!", rating: 5 },
-  { name: "Arjun Patel", role: "Product Designer", text: "Love the dark mode and product discovery. Perfect portfolio project showcasing full-stack skills.", rating: 5 },
-  { name: "Sneha Reddy", role: "CS Graduate", text: "The admin dashboard and order management features make this stand out from typical college projects.", rating: 5 },
+  { name: "Priya S.", role: "Bengaluru", text: "Checkout took less than a minute and my earbuds arrived well packed. Smooth experience from start to finish.", rating: 5 },
+  { name: "Arjun P.", role: "Ahmedabad", text: "Great flash deals and the wishlist makes it easy to wait for the right price. The site looks great in dark mode too.", rating: 5 },
+  { name: "Sneha R.", role: "Hyderabad", text: "Love the skincare range. Product photos match exactly what I received, and order tracking is clear.", rating: 5 },
 ];
 
 export default function Testimonials() {

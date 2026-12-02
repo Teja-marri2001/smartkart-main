@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { FiArrowRight, FiTruck, FiShield, FiRefreshCw } from "react-icons/fi";
 import Button from "../ui/Button";
+import SafeImage from "../ui/SafeImage";
 
 export default function Hero() {
   return (
@@ -25,8 +26,8 @@ export default function Hero() {
           </div>
           <div className="mt-12 grid grid-cols-3 gap-4">
             {[
-              { icon: FiTruck, label: "Free Delivery", sub: "On orders ₹999+" },
-              { icon: FiShield, label: "Secure Pay", sub: "Mock checkout" },
+              { icon: FiTruck, label: "Fast Delivery", sub: "Flat ₹49 shipping" },
+              { icon: FiShield, label: "Secure Pay", sub: "Safe checkout" },
               { icon: FiRefreshCw, label: "Easy Returns", sub: "30-day policy" },
             ].map(({ icon: Icon, label, sub }) => (
               <div key={label} className="text-center md:text-left">
@@ -44,10 +45,11 @@ export default function Hero() {
           className="relative"
         >
           <div className="glass rounded-3xl p-6">
-            <img
-              src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=800"
-              alt="NovaCart Hero"
-              className="rounded-2xl shadow-2xl"
+            <SafeImage
+              src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=1000&q=80&auto=format&fit=crop"
+              alt="Shopping bags with new-season products"
+              loading="eager"
+              className="aspect-[4/3] w-full rounded-2xl object-cover shadow-2xl"
             />
             <div className="absolute -bottom-4 -left-4 rounded-2xl glass p-4">
               <p className="text-2xl font-bold text-gradient">12K+</p>

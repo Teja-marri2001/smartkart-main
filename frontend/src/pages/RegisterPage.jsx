@@ -35,7 +35,7 @@ export default function RegisterPage() {
         <Card className="glass">
           <CardHeader>
             <CardTitle className="text-2xl">Create account</CardTitle>
-            <p className="mt-1 text-sm text-slate-500">Join NovaCart today</p>
+            <p className="mt-1 text-sm text-slate-500">Join SmartKart today</p>
           </CardHeader>
           <CardContent>
             <form onSubmit={handleSubmit} className="space-y-4">

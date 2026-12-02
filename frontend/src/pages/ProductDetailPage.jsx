@@ -7,6 +7,7 @@ import { formatPrice, getDiscountedPrice } from "../lib/utils";
 import Button from "../components/ui/Button";
 import Input, { Label, Textarea } from "../components/ui/Input";
 import Badge from "../components/ui/Badge";
+import SafeImage from "../components/ui/SafeImage";
 import Card, { CardContent } from "../components/ui/Card";
 
 export default function ProductDetailPage() {
@@ -42,7 +43,7 @@ export default function ProductDetailPage() {
     <div className="mx-auto max-w-7xl px-4 py-10 lg:px-8">
       <div className="grid gap-10 lg:grid-cols-2">
         <div className="overflow-hidden rounded-3xl bg-slate-100 dark:bg-slate-800">
-          <img src={product.imageUrl} alt={product.name} className="aspect-square w-full object-cover" />
+          <SafeImage src={product.imageUrl} alt={product.name} loading="eager" className="aspect-square w-full object-cover" />
         </div>
         <div>
           <Badge>{product.brand}</Badge>

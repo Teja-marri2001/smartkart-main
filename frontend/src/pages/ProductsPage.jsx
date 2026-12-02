@@ -56,7 +56,7 @@ export default function ProductsPage() {
       <div className="mb-8 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
         <div>
           <h1 className="font-display text-3xl font-bold">
-            {deals === "flash" ? "Flash Deals" : categoryId ? "Category Products" : "All Products"}
+            {deals === "flash" ? "Flash Deals" : categoryId ? (products[0]?.category || "Category") : "All Products"}
           </h1>
           <p className="text-slate-500">{products.length} products found</p>
         </div>

@@ -36,7 +36,7 @@ export default function LoginPage() {
         <Card className="glass">
           <CardHeader>
             <CardTitle className="text-2xl">Welcome back</CardTitle>
-            <p className="mt-1 text-sm text-slate-500">Sign in to your NovaCart account</p>
+            <p className="mt-1 text-sm text-slate-500">Sign in to your SmartKart account</p>
           </CardHeader>
           <CardContent>
             <form onSubmit={handleSubmit} className="space-y-4">

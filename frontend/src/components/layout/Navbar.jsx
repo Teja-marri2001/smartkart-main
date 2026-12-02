@@ -22,10 +22,10 @@ export default function Navbar() {
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 lg:px-8">
         <Link to="/" className="flex items-center gap-2">
           <div className="flex h-10 w-10 items-center justify-center rounded-xl gradient-brand text-lg font-bold text-white shadow-lg">
-            N
+            S
           </div>
           <span className="font-display text-xl font-bold tracking-tight">
-            Nova<span className="text-gradient">Cart</span>
+            Smart<span className="text-gradient">Kart</span>
           </span>
         </Link>
 

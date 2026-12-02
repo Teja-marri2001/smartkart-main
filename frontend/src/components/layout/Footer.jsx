@@ -8,7 +8,7 @@ export default function Footer() {
         <div className="grid gap-10 md:grid-cols-4">
           <div>
             <div className="mb-4 flex items-center gap-2">
-              <div className="flex h-9 w-9 items-center justify-center rounded-lg gradient-brand font-bold text-white">N</div>
+              <div className="flex h-9 w-9 items-center justify-center rounded-lg gradient-brand font-bold text-white">S</div>
               <span className="font-display text-lg font-bold">SmartKart</span>
             </div>
             <p className="text-sm text-slate-500 dark:text-slate-400">
@@ -41,7 +41,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-slate-200 pt-8 dark:border-slate-800 md:flex-row">
-          <p className="text-sm text-slate-500">© 2026 SmartKart. Portfolio Project.</p>
+          <p className="text-sm text-slate-500">© 2026 SmartKart. All rights reserved.</p>
           <div className="flex gap-4 text-slate-400">
             <FiGithub className="hover:text-brand-600 cursor-pointer" />
             <FiTwitter className="hover:text-brand-600 cursor-pointer" />

@@ -3,6 +3,7 @@ import { useParams, useNavigate } from "react-router-dom";
 import { getOrder } from "../lib/api";
 import { formatPrice } from "../lib/utils";
 import Badge from "../components/ui/Badge";
+import SafeImage from "../components/ui/SafeImage";
 import Card, { CardContent, CardHeader, CardTitle } from "../components/ui/Card";
 
 export default function OrderDetailPage() {
@@ -27,7 +28,7 @@ export default function OrderDetailPage() {
         <CardContent className="space-y-4">
           {order.items?.map((item) => (
             <div key={item.id} className="flex items-center gap-4">
-              <img src={item.imageUrl} alt={item.productName} className="h-16 w-16 rounded-lg object-cover" />
+              <SafeImage src={item.imageUrl} alt={item.productName} className="h-16 w-16 shrink-0 rounded-lg object-cover" />
               <div className="flex-1">
                 <p className="font-medium">{item.productName}</p>
                 <p className="text-sm text-slate-500">Qty: {item.quantity}</p>

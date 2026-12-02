@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
+import SafeImage from "../ui/SafeImage";
 
 export default function CategoryGrid({ categories }) {
   return (
@@ -13,7 +14,7 @@ export default function CategoryGrid({ categories }) {
                 to={`/products?category=${cat.id}`}
                 className="group relative block overflow-hidden rounded-2xl"
               >
-                <img src={cat.imageUrl} alt={cat.name} className="aspect-[4/5] w-full object-cover transition duration-500 group-hover:scale-110" />
+                <SafeImage src={cat.imageUrl} alt={cat.name} className="aspect-[4/5] w-full object-cover transition duration-500 group-hover:scale-110" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
                 <div className="absolute bottom-4 left-4">
                   <h3 className="text-lg font-bold text-white">{cat.name}</h3>

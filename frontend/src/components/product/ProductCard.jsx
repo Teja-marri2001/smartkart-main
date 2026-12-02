@@ -4,6 +4,7 @@ import { FiHeart, FiShoppingCart, FiStar } from "react-icons/fi";
 import { formatPrice, getDiscountedPrice } from "../../lib/utils";
 import Button from "../ui/Button";
 import Badge from "../ui/Badge";
+import SafeImage from "../ui/SafeImage";
 
 export default function ProductCard({ product, onAddToCart, onAddToWishlist, compact = false }) {
   const discounted = getDiscountedPrice(Number(product.price), Number(product.discount));
@@ -16,8 +17,8 @@ export default function ProductCard({ product, onAddToCart, onAddToWishlist, com
       className="group overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:shadow-xl dark:border-slate-800 dark:bg-slate-900"
     >
       <Link to={`/products/${product.id}`} className="relative block aspect-square overflow-hidden bg-slate-100 dark:bg-slate-800">
-        <img
-          src={product.imageUrl || "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"}
+        <SafeImage
+          src={product.imageUrl}
           alt={product.name}
           className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
         />
